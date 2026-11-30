@@ -1,2 +1,2 @@
 # Daftar UserID yang diizinkan menggunakan Wrench & Pull Helper
-172198 # Mike / CREJA
+172198 # Mike
